@@ -1,0 +1,42 @@
+# FRP 客户端配置模板
+# 使用前请修改以下内容：
+#   serverAddr  → 你的 FRP 服务器 IP
+#   auth.token  → 和服务器上 /etc/frp/token 一致
+#   proxies     → 根据你的需求修改
+
+serverAddr = "你的服务器IP"
+serverPort = 7000
+
+auth.method = "token"
+auth.token = "你的token"
+
+# TLS 加密
+transport.tls.enable = true
+
+# TCP Mux 连接复用
+transport.tcpMux = true
+
+# TCP Keepalive（防空闲断连）
+transport.tcpKeepalive = 7200
+
+# 代理列表（根据需要修改）
+[[proxies]]
+name = "rdp-tcp"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 3389
+remotePort = 8023
+
+[[proxies]]
+name = "rdp-udp"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 3389
+remotePort = 8024
+
+[[proxies]]
+name = "jjz-relay"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 8790
+remotePort = 8788
