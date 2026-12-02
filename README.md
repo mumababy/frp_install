@@ -17,7 +17,7 @@ FRP 内网穿透一键部署方案，服务端 Linux + 客户端 Windows，开�
 | `install_frpc.ps1` | 一键安装脚本：NSSM 管理 frpc Windows 服务 |
 | `frpc_template.toml` | 客户端配置模板（供参考） |
 
-客户端二进制文件（frpc.exe、nssm.exe）见 [Release v1.0.0](https://github.com/mumababy/frp_install/releases/tag/v1.0.0)。
+客户端二进制文件（frpc.exe、nssm.exe）见 [Release v1.0.1](https://github.com/mumababy/frp_install/releases/tag/v1.0.1)。
 
 ---
 
@@ -84,7 +84,7 @@ tail -f /var/log/frps/frps.log  # 文件日志
 
 **第 1 步：下载文件**
 
-用浏览器打开 [Release v1.0.0](https://github.com/mumababy/frp_install/releases/tag/v1.0.0)，下载以下两个文件：
+用浏览器打开 [Release v1.0.1](https://github.com/mumababy/frp_install/releases/tag/v1.0.1)，下载以下两个文件：
 
 - `frpc.exe`
 - `nssm.exe`
